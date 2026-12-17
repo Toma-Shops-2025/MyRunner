@@ -1,16 +1,22 @@
-# Deploy MyRunner on Vercel (free Hobby tier)
+# Deploy MyRunner on Vercel (primary host)
 
-Use this when Netlify is unavailable. **You do not need Netlify** to recover environment variables — each value comes from the service that issued it (or from this repo where noted).
+Production web hosting for MyRunner is **Vercel** (Hobby tier). The repo builds with Nitro’s **Vercel** preset by default (`vite.config.ts`); Netlify remains optional via `netlify.toml`.
 
-## 1. Import the repo
+**Vercel project (team):** [myrunner](https://vercel.com/toma-shops-2025/myrunner) — GitHub **Toma-Shops-2025/MyRunner**, branch `main`.
+
+You do not need Netlify to recover environment variables — each value comes from the service that issued it (or copy names from Netlify → Vercel once).
+
+## 1. Import the repo (already done if you use the link above)
 
 1. Sign up at [vercel.com](https://vercel.com) with **GitHub**.
-2. **Add New Project** → import **Toma-Shops-2025/MyRunner**.
+2. **Add New Project** → import **Toma-Shops-2025/MyRunner** (skip if linked).
 3. Framework: **TanStack Start** (auto-detected). Root: repository root.
 4. Build command (from `vercel.json`): `node scripts/write-deploy-meta.mjs && npm run build`
 5. **Do not** set a custom output directory — Nitro writes `.vercel/output` automatically.
 
 ## 2. Environment variables (Production)
+
+**Cannot access Netlify?** Use **[RECOVER_ENV_WITHOUT_NETLIFY.md](./RECOVER_ENV_WITHOUT_NETLIFY.md)** — Supabase + Stripe + Mapbox only (no Netlify).
 
 In **Project → Settings → Environment Variables**, add each name below for **Production** (and Preview if you want branch deploys). Use `.env.example` as a checklist.
 
