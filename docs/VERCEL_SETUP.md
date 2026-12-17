@@ -16,7 +16,7 @@ You do not need Netlify to recover environment variables — each value comes fr
 
 ## 2. Environment variables (Production)
 
-Migrating off Netlify? Use **[NETLIFY_TO_VERCEL_ENV.md](./NETLIFY_TO_VERCEL_ENV.md)** for a short copy list and DNS steps.
+**Cannot access Netlify?** Use **[RECOVER_ENV_WITHOUT_NETLIFY.md](./RECOVER_ENV_WITHOUT_NETLIFY.md)** — Supabase + Stripe + Mapbox only (no Netlify).
 
 In **Project → Settings → Environment Variables**, add each name below for **Production** (and Preview if you want branch deploys). Use `.env.example` as a checklist.
 
