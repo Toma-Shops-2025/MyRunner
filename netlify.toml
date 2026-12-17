@@ -1,3 +1,4 @@
+# Legacy standby host — production is Vercel (see docs/VERCEL_SETUP.md).
 [build]
   # COMMIT_REF / BRANCH are set automatically when Netlify builds from Git.
   command = "node scripts/write-deploy-meta.mjs && npm run build"

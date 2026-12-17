@@ -18,7 +18,7 @@ function createSupabaseClient() {
   }
 
   if (!url || !key) {
-    console.error("[Supabase] Missing keys. Check Netlify Env Vars.");
+    console.error("[Supabase] Missing keys. Set VITE_SUPABASE_* in your host env (e.g. Vercel Project → Environment Variables).");
     return createClient<Database>("https://placeholder.supabase.co", "placeholder");
   }
 
