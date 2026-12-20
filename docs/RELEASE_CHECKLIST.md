@@ -1,10 +1,10 @@
 # MyRunner release checklist
 
-## Web deploy (Netlify or Vercel)
+## Web deploy (Vercel — primary)
 
-1. Merge to `main`.
-2. **Netlify:** Site → Deploys → **Clear cache and deploy** (or pay account + auto-deploy).
-3. **Vercel:** [docs/VERCEL_SETUP.md](./VERCEL_SETUP.md) — import repo, env vars, custom domain.
+1. Merge to `main` (Vercel auto-deploys from GitHub).
+2. **Vercel:** [docs/VERCEL_SETUP.md](./VERCEL_SETUP.md) — env vars, custom domain, redeploy after secret changes.
+3. **Netlify (legacy):** only if you intentionally keep a standby site; otherwise ignore.
 4. Confirm [https://myrunner.shop/deploy.json](https://myrunner.shop/deploy.json) `commit` matches `main`.
 5. Smoke-test: home, pricing, driver signup submit, login.
 
