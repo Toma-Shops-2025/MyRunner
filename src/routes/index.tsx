@@ -33,7 +33,7 @@ function Landing() {
               <h1 className="mt-6 font-serif text-6xl leading-[1.05] sm:text-7xl lg:text-8xl drop-shadow-[0_4px_20px_rgba(0,0,0,0.8)] font-black">
                 Need it moved?
                 <br />
-                <span className="italic text-gold">Built for launch.</span>
+                <span className="italic text-gold">Anything. Anywhere. Anytime.</span>
               </h1>
               <p className="mt-8 max-w-xl text-lg text-white/90 drop-shadow-[0_2px_8px_rgba(0,0,0,0.8)] font-bold">
                 MyRunner arranges pickup and delivery of eligible items between people and places.
